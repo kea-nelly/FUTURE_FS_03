@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ember &amp; Oak — Wood-fired neighborhood kitchen, Brooklyn</title>
+    <meta
+      name="description"
+      content="A neighborhood kitchen in Brooklyn for wood-fired plates, slow coffee, and natural wine. Open Tue–Sun, 8am to 11pm."
+    />
+    <meta
+      property="og:title"
+      content="Ember &amp; Oak — Wood-fired Brooklyn kitchen"
+    />
+    <meta
+      property="og:description"
+      content="Seasonal fire-cooked plates, slow coffee, and honest hospitality."
+    />
+    <meta property="og:type" content="website" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#home" class="brand" data-nav="home">
+          <span class="brand-mark">E</span>
+          <span class="brand-text"
+            >Ember <span class="ember">&amp;</span> Oak</span
+          >
+        </a>
+        <nav class="nav-links">
+          <a href="#home" data-nav="home">Home</a>
+          <a href="#menu" data-nav="menu">Menu</a>
+          <a href="#story" data-nav="story">Story</a>
+          <a href="#visit" data-nav="visit">Visit</a>
+          <a href="#pitch" data-nav="pitch">Pitch</a>
+        </nav>
+        <a href="#visit" class="btn btn-primary nav-cta" data-nav="visit"
+          >Reserve →</a
+        >
+        <button
+          class="menu-toggle"
+          aria-label="Menu"
+          onclick="document.body.classList.toggle('mobile-open')"
+        >
+          ≡
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="page">
+        <section class="hero">
+          <img
+            src="assets/hero-dish.jpg"
+            alt="Wood-fired plate"
+            class="hero-bg"
+          />
+          <div class="hero-fade"></div>
+          <div class="container hero-inner">
+            <span class="pill"
+              ><span class="dot"></span>Open tonight · 5pm – 11pm</span
+            >
+            <h1 class="display">
+              Cooked<br />over <em>fire.</em><br />Made for<br />the table.
+            </h1>
+            <p class="lead">
+              A neighborhood kitchen in Brooklyn where seasonal ingredients meet
+              live flame, slow coffee, and natural wine. Pull up a stool — stay
+              a while.
+            </p>
+            <div class="hero-cta">
+              <a href="#visit" class="btn btn-primary" data-nav="visit"
+                >Reserve a table →</a
+              >
+              <a href="#menu" class="btn btn-ghost" data-nav="menu"
+                >See the menu</a
+              >
+            </div>
+          </div>
+        </section>
+        <div class="container">
+          <div class="stat-grid">
+            <div>
+              <div class="stat-k">7yrs</div>
+              <div class="stat-v">Serving the block</div>
+            </div>
+            <div>
+              <div class="stat-k">120°</div>
+              <div class="stat-v">Open hearth</div>
+            </div>
+            <div>
+              <div class="stat-k">32</div>
+              <div class="stat-v">Local farms</div>
+            </div>
+            <div>
+              <div class="stat-k">4.9★</div>
+              <div class="stat-v">1,200+ reviews</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="marquee">
+          <div class="marquee-track">
+            <span
+              >Wood-fired ✦ Seasonal ✦ Locally sourced ✦ Slow coffee ✦ Family
+              recipes ✦ Open hearth ✦ Natural wine ✦</span
+            >
+            <span
+              >Wood-fired ✦ Seasonal ✦ Locally sourced ✦ Slow coffee ✦ Family
+              recipes ✦ Open hearth ✦ Natural wine ✦</span
+            >
+          </div>
+        </div>
+
+        <section class="container section">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Signatures</span>
+              <h2 class="display">
+                Plates the<br />
+                regulars order.
+              </h2>
+            </div>
+            <a href="#menu" class="link" data-nav="menu">Full menu →</a>
+          </div>
+          <div class="dish-grid">
+            <article class="dish">
+              <div class="dish-img"><img src="assets/dish-1.jpg" alt="" /></div>
+              <div class="dish-body">
+                <div>
+                  <h3>Sourdough Stack</h3>
+                  <p>Wild yeast pancakes, wildflower honey, summer berries.</p>
+                </div>
+                <span class="price">R159</span>
+              </div>
+            </article>
+            <article class="dish">
+              <div class="dish-img"><img src="assets/dish-2.jpg" alt="" /></div>
+              <div class="dish-body">
+                <div>
+                  <h3>Burnt Sourdough</h3>
+                  <p>
+                    Charred levain, cultured butter, smoked chili oil, herbs.
+                  </p>
+                </div>
+                <span class="price">R120</span>
+              </div>
+            </article>
+            <article class="dish">
+              <div class="dish-img"><img src="assets/dish-3.jpg" alt="" /></div>
+              <div class="dish-body">
+                <div>
+                  <h3>Hearth Burger</h3>
+                  <p>Dry-aged beef, raclette, brioche, hand-cut frites.</p>
+                </div>
+                <span class="price">R300</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="story-strip">
+          <div class="container two-col">
+            <img
+              src="assets/interior.jpg"
+              alt="Inside Ember & Oak"
+              class="rounded"
+            />
+            <div>
+              <span class="eyebrow">Our story</span>
+              <h2 class="display">Built around<br /><em> one fire.</em></h2>
+              <p class="lead">
+                We opened in 2018 with a stone hearth, a sourdough starter named
+                Ruth, and the belief that a great meal starts with the people
+                growing the food. Seven years later — same fire, same Ruth.
+              </p>
+              <a href="#story" class="link" data-nav="story"
+                >Read the story →</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <section class="press">
+          <div class="container">
+            <p class="press-label">As featured in</p>
+            <div class="press-grid">
+              <span>New York Magazine</span><span>Eater NY</span
+              ><span>The Infatuation</span> <span>Bon Appétit</span
+              ><span>Resy</span><span>Time Out</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="testimonials">
+          <div class="container">
+            <span class="eyebrow">What people say</span>
+            <h2 class="display">
+              Loved by the <br />neighborhood. <em>And the press.</em>
+            </h2>
+            <br />
+            <br />
+
+            <video width="1020" height="840" autoplay muted controls loop>
+              <source src="assets/showcase.mp4" type="video/mp4" />
+            </video>
+            <div class="quote-grid">
+              <figure>
+                <div class="quot">“</div>
+                <blockquote>
+                  The kind of place that makes you want to move to the block.
+                </blockquote>
+                <figcaption>— Brooklyn Magazine</figcaption>
+              </figure>
+              <figure>
+                <div class="quot">“</div>
+                <blockquote>
+                  A hearth, a sourdough loaf, and a wine list that knows what
+                  it's doing. What more do you need?
+                </blockquote>
+                <figcaption>— Eater NY</figcaption>
+              </figure>
+              <figure>
+                <div class="quot">“</div>
+                <blockquote>
+                  We came for brunch and stayed until last call. Twice.
+                </blockquote>
+                <figcaption>— Maya R., regular</figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="container section faq-section">
+          <div class="faq-grid">
+            <div>
+              <span class="eyebrow">Good to know</span>
+              <h2 class="display">
+                Questions, <br />
+                <em>answered.</em>
+              </h2>
+            </div>
+            <ul class="faq">
+              <li>
+                <details open>
+                  <summary>
+                    Do you take walk-ins?<span class="plus">+</span>
+                  </summary>
+                  <p>
+                    Always at the bar — eight stools, first come first served.
+                    The dining room books up about a week ahead on weekends, so
+                    we recommend reserving.
+                  </p>
+                </details>
+              </li>
+              <li>
+                <details>
+                  <summary>
+                    Is the menu vegetarian-friendly?<span class="plus">+</span>
+                  </summary>
+                  <p>
+                    Yes. About a third of the menu is vegetable-forward, and our
+                    kitchen happily adapts most plates. Tell us about allergies
+                    when you book.
+                  </p>
+                </details>
+              </li>
+              <li>
+                <details>
+                  <summary>
+                    Do you do private events?<span class="plus">+</span>
+                  </summary>
+                  <p>
+                    We host buyouts and semi-private dinners for 14–60 guests.
+                    Email events@emberandoak.co for menus and pricing.
+                  </p>
+                </details>
+              </li>
+              <li>
+                <details>
+                  <summary>
+                    Where do you source from?<span class="plus">+</span>
+                  </summary>
+                  <p>
+                    32 farms across the Hudson Valley and Long Island, plus
+                    seafood from Greenpoint Fish &amp; Lobster.
+                  </p>
+                </details>
+              </li>
+              <li>
+                <details>
+                  <summary>
+                    Is there parking?<span class="plus">+</span>
+                  </summary>
+                  <p>Street parking on is there.</p>
+                </details>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="container section center">
+          <h2 class="display xl">Come hungry.<br /><em>Leave full.</em></h2>
+          <p class="lead">
+            Walk-ins welcome at the bar. Reserve ahead for the dining room.
+          </p>
+          <a href="#visit" class="btn btn-primary" data-nav="visit"
+            >Book a table →</a
+          >
+        </section>
+      </section>
+
+      <section id="menu" class="page" hidden>
+        <section class="page-header">
+          <div class="container">
+            <span class="eyebrow">What we're cooking</span>
+
+            <h1 class="display xl">The menu.<br /><em>Always changing.</em></h1>
+            <p class="lead">
+              We cook with what's in season and what showed up at the back door
+              this morning.
+            </p>
+          </div>
+        </section>
+
+        <div class="container section">
+          <div class="menu-grid">
+            <section>
+              <header class="menu-head">
+                <h2>Brunch</h2>
+                <span>Sat &amp; Sun · 10am – 2pm</span>
+              </header>
+              <ul class="menu-list">
+                <li>
+                  <div>
+                    <h3>Sourdough Stack</h3>
+                    <p>Wild yeast pancakes, wildflower honey, berries</p>
+                  </div>
+                  <span>R150</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Burnt Sourdough</h3>
+                    <p>Charred levain, cultured butter, chili oil</p>
+                  </div>
+                  <span>R120</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Smoked Trout Toast</h3>
+                    <p>House-cured trout, crème fraîche, dill</p>
+                  </div>
+                  <span>R170</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Cast-Iron Eggs</h3>
+                    <p>Two eggs, sausage, hash, market greens</p>
+                  </div>
+                  <span>R70</span>
+                </li>
+              </ul>
+            </section>
+            <section>
+              <header class="menu-head">
+                <h2>Small Plates</h2>
+                <span>To share — or don't</span>
+              </header>
+              <ul class="menu-list">
+                <li>
+                  <div>
+                    <h3>Charred Greens</h3>
+                    <p>Brassicas, miso butter, sesame</p>
+                  </div>
+                  <span>R90</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Burrata &amp; Stone Fruit</h3>
+                    <p>Local burrata, peaches, basil oil</p>
+                  </div>
+                  <span>R123</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Hearth Bread &amp; Tallow</h3>
+                    <p>House loaf, beef tallow, sea salt</p>
+                  </div>
+                  <span>R50</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Smoked Beets</h3>
+                    <p>Yogurt, walnut, sumac</p>
+                  </div>
+                  <span>R101</span>
+                </li>
+              </ul>
+            </section>
+            <section>
+              <header class="menu-head">
+                <h2>From the Hearth</h2>
+                <span>Cooked over white oak</span>
+              </header>
+              <ul class="menu-list">
+                <li>
+                  <div>
+                    <h3>Hearth Burger</h3>
+                    <p>Dry-aged beef, raclette, brioche, frites</p>
+                  </div>
+                  <span>R79</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Half Chicken</h3>
+                    <p>Brick-pressed, lemon, schmaltz potatoes</p>
+                  </div>
+                  <span>R190</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Whole Branzino</h3>
+                    <p>Salt-baked, fennel, salsa verde</p>
+                  </div>
+                  <span>R54</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Wood-fired Carrots</h3>
+                    <p>Honey, harissa, labneh</p>
+                  </div>
+                  <span>R134</span>
+                </li>
+              </ul>
+            </section>
+            <section>
+              <header class="menu-head">
+                <h2>Sips</h2>
+                <span>Natural wine, slow coffee</span>
+              </header>
+              <ul class="menu-list">
+                <li>
+                  <div>
+                    <h3>Espresso</h3>
+                    <p>Single origin, rotating roasters</p>
+                  </div>
+                  <span>R59</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Pour-over</h3>
+                    <p>Whatever's bright today</p>
+                  </div>
+                  <span>R68</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Glass of Natural Wine</h3>
+
+                    <p>Ask your server — list rotates weekly</p>
+                  </div>
+                  <span>R69</span>
+                </li>
+                <li>
+                  <div>
+                    <h3>Smoked Old Fashioned</h3>
+                    <p>Rye, demerara, cherrywood smoke</p>
+                  </div>
+                  <span>R100</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+          <div class="thumb-grid">
+            <img src="assets/dish-1.jpg" alt="dish food" /><img
+              src="assets/dish-2.jpg"
+              alt="dish"
+            /><img src="assets/dish-3.jpg" alt="dish" />
+          </div>
+          <div class="thumb-grid">
+            <img src="assets/espresso.jpeg" alt="drinks" width="100%" />
+            <img src="assets/wine.jpeg" alt="drinks" width="100%" />
+            <img src="assets/cocktail.jpeg" alt="drinks" width="100%" />
+          </div>
+        </div>
+      </section>
+
+      <section id="story" class="page" hidden>
+        <section class="container page-header">
+          <span class="eyebrow">Est. 2018, Brooklyn, Pretoria</span>
+          <h1 class="display xl">
+            We built a<br />restaurant<br />around <em>one fire.</em>
+          </h1>
+        </section>
+        <div class="container two-col section">
+          <img src="assets/interior.jpg" alt="" class="rounded" />
+          <div class="prose">
+            <h2>Our Story</h2>
+            <p>
+              Ember &amp; Oak started as a pop-up in a friend's backyard in
+              Bushwick. One stone hearth, a sourdough starter named
+              <em>Ruth</em>, and twenty-six chairs we'd bought off Craigslist.
+            </p>
+            <p>
+              Seven years later we have a real roof. Same stone. Same Ruth. The
+              menu changes every Tuesday — but the rule hasn't: cook over fire,
+              buy from people we know, and feed the room like it's our home.
+            </p>
+          </div>
+        </div>
+
+        <div class="container two-col section">
+          <video autoplay muted controls loop>
+            <source src="assets/Happy staff.mp4" type="video/mp4" />
+          </video>
+          <div class="prose">
+            <h2>Our Staff and service experience</h2>
+            <h3>
+              At Ember & Oak, our greatest pride isn’t only what comes from the
+              fire—it’s the people who bring it to life.
+            </h3>
+            <p>
+              Our team is a family of passionate, genuinely happy individuals
+              who love what they do, and it shows in every detail. From the warm
+              welcome at the door to the care taken with every plate, their
+              energy creates an atmosphere that feels effortless, yet
+              unforgettable.
+            </p>
+            <p>
+              Service here is never rushed, never forced—only thoughtful,
+              attentive, and sincere. We believe that exceptional dining is
+              built on connection, and our staff are dedicated to making every
+              guest feel seen, valued, and completely at home.
+            </p>
+            <p>
+              <b
+                >When the people behind the experience are happy, the experience
+                itself becomes something truly special.</b
+              >
+            </p>
+          </div>
+        </div>
+        <section class="story-strip">
+          <div class="container two-col">
+            <div class="prose">
+              <span class="eyebrow">The kitchen</span>
+              <h2 class="display">Slow coffee.<br />Long mornings.</h2>
+              <p>
+                Mornings are quiet here. We pull espresso on a 1962 Faema, brew
+                pour-overs from rotating roasters, and bake the day's loaves
+                before the door unlocks.
+              </p>
+              <p>
+                By 5pm the hearth is roaring. By 9 the wine glasses are empty
+                and somebody's brought out a record.
+              </p>
+            </div>
+            <img src="assets/coffee-pour.jpg" alt="" class="rounded" />
+          </div>
+        </section>
+        <section class="container section">
+          <div class="timeline">
+            <div>
+              <div class="stat-k">2018</div>
+              <h3>Backyard pop-up</h3>
+              <p>26 chairs and a stone hearth in Brooklyn.</p>
+            </div>
+            <div>
+              <div class="stat-k">2020</div>
+              <h3>Linden Avenue</h3>
+              <p>Found a brick warehouse with great bones.</p>
+            </div>
+            <div>
+              <div class="stat-k">2024</div>
+              <h3>Coffee program</h3>
+              <p>Launched our slow morning service.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section id="visit" class="page" hidden>
+        <section class="container page-header">
+          <span class="eyebrow">Visit · Reserve</span>
+          <h1 class="display xl">Pull up<br />a <em>stool.</em></h1>
+          <p class="lead">
+            Walk-ins welcome at the bar. Reservations recommended for the dining
+            room.
+          </p>
+        </section>
+        <div class="container two-col section">
+          <div class="card form-card">
+            <img
+              src="assets/icon-256x256.gif"
+              alt="Computer man"
+              style="width: 108px; height: 108px"
+            />
+            <br />
+            <h2>Request a table</h2>
+
+            <p class="muted">
+              We'll confirm by email within an hour during open hours.
+            </p>
+            <form
+              onsubmit="
+                event.preventDefault();
+                this.style.display = 'none';
+                this.nextElementSibling.hidden = false;
+              "
+            >
+              <label>Name<input required placeholder="Full name" /></label>
+              <label
+                >Email<input type="email" required placeholder="you@email.com"
+              /></label>
+              <div class="row">
+                <label>Date<input type="date" required /></label
+                ><label>Time<input type="time" required /></label>
+              </div>
+              <label
+                >Party size<input
+                  type="number"
+                  min="1"
+                  max="20"
+                  required
+                  placeholder="2"
+              /></label>
+              <label
+                >Notes<textarea
+                  rows="3"
+                  placeholder="Allergies, occasion…"
+                ></textarea>
+              </label>
+              <button type="submit" class="btn btn-primary block">
+                Request table →
+              </button>
+            </form>
+            <div hidden class="success">
+              <h3>Got it ✦</h3>
+              <p>Thanks — we'll be in touch shortly to confirm your table.</p>
+            </div>
+          </div>
+          <div class="info-stack">
+            <img src="assets/interior.jpg" alt="" class="rounded info-img" />
+            <div class="card">
+              <h3>Address 📍</h3>
+              <p>
+                Veale street, Nieuw <br />Muckleneuk<br />Brooklyn, Pretoria
+                0181
+              </p>
+
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3592.97028273553!2d28.233367299999998!3d-25.771545099999987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9561095b50331b%3A0x4d317cf620bc3f1c!2sWood%20%26%20Fire!5e0!3m2!1sen!2sza!4v1776404203524!5m2!1sen!2sza"
+                width="600"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="card">
+              <h3>Hours</h3>
+              <ul class="hours">
+                <li><span>Mon</span><span class="ember">Closed</span></li>
+                <li><span>Tue – Fri</span><span>5pm – 11pm</span></li>
+                <li><span>Sat – Sun</span><span>10am – 11pm</span></li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Contact</h3>
+              <a href="tel:+17185550199">(012) 346 · 2261</a><br />
+              <a href="mailto:woodandfire@gmail.com">woodandfire@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pitch" class="page" hidden>
+        <section class="container page-header">
+          <span class="eyebrow">Live pitch · for the owner</span>
+          <h1 class="display xl">
+            A website<br />that <em>earns its</em><br />keep.
+          </h1>
+          <p class="lead">
+            Most restaurant sites are brochures. This one is a host — greeting
+            guests, answering questions, and seating tables while the kitchen
+            keeps cooking.
+          </p>
+        </section>
+        <div class="container section">
+          <div class="goal-grid">
+            <div class="card">
+              <div class="big-num">01</div>
+              <h3>Fill more tables, faster</h3>
+              <p>
+                A frictionless reservation flow on every page replaces the
+                missed-call problem and captures bookings 24/7.
+              </p>
+            </div>
+            <div class="card">
+              <div class="big-num">02</div>
+              <h3>Show the room before guests arrive</h3>
+              <p>
+                Editorial photography sets expectations and converts
+                Instagram-curious visitors into walk-ins.
+              </p>
+            </div>
+            <div class="card">
+              <div class="big-num">03</div>
+              <h3>Own their search story</h3>
+              <p>
+                Per-page SEO copy means Ember &amp; Oak shows up for "wood-fired
+                Brooklyn" and "natural wine Bushwick."
+              </p>
+            </div>
+            <div class="card">
+              <div class="big-num">04</div>
+              <h3>A menu that updates with the week</h3>
+              <p>
+                The menu page is structured so the chef can swap dishes weekly
+                without touching design.
+              </p>
+            </div>
+          </div>
+        </div>
+        <section class="story-strip">
+          <div class="container">
+            <span class="eyebrow">Built with</span>
+            <h2 class="display">
+              Modern stack.<br /><em>Zero maintenance headaches.</em>
+            </h2>
+            <div class="goal-grid three">
+              <div class="card sm">
+                <h3>Standalone HTML</h3>
+                <p>Self-contained — host anywhere, no build step.</p>
+              </div>
+              <div class="card sm">
+                <h3>Design system</h3>
+                <p>One source of truth for color, typography, and spacing.</p>
+              </div>
+              <div class="card sm">
+                <h3>Mobile-first</h3>
+                <p>Responsive across phones, tablets, and desktops.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="container section center">
+          <h2 class="display xl">The deliverable.</h2>
+          <p class="lead">
+            A live, mobile-first website with reservations, menu, story, and
+            contact — ready to hand off.
+          </p>
+          <a href="mailto:hello@emberandoak.co" class="btn btn-primary"
+            >Talk to me about it →</a
+          >
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-mark">E</span>
+            <span class="brand-text">Ember &amp; Oak</span>
+          </div>
+          <p>
+            A neighborhood kitchen serving fire-cooked plates, slow coffee, and
+            honest hospitality since 2018.
+          </p>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <p>
+            Veale street, Nieuw <br />Muckleneuk<br />Brooklyn, Pretoria 0181
+          </p>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p>Tue – Sun · 8am – 11pm<br />Closed Mondays</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 Ember &amp; Oak. All rights reserved.</p>
+        <div>
+          <a href="#menu">Menu</a><a href="#story">Story</a
+          ><a href="#visit">Visit</a><a href="#pitch">Pitch</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
